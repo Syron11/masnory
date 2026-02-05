@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- GLightbox -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+  />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Gallery</h1>
+    <p>Masonry grid with GLightbox</p>
+
+    <div class="grid" id="grid">
+      <div class="grid-sizer"></div>
+
+      <a class="grid-item glightbox h2" href="https://picsum.photos/1200/900?1" data-gallery="gallery">
+        <img src="https://picsum.photos/600/800?1" />
+      </a>
+
+      <a class="grid-item glightbox" href="https://picsum.photos/1200/900?2" data-gallery="gallery">
+        <img src="https://picsum.photos/600/400?2" />
+      </a>
+
+      <a class="grid-item glightbox" href="https://picsum.photos/1200/900?3" data-gallery="gallery">
+        <img src="https://picsum.photos/600/400?3" />
+      </a>
+
+      <a class="grid-item glightbox h2" href="https://picsum.photos/1200/900?4" data-gallery="gallery">
+        <img src="https://picsum.photos/600/800?4" />
+      </a>
+
+      <a class="grid-item glightbox" href="https://picsum.photos/1200/900?5" data-gallery="gallery">
+        <img src="https://picsum.photos/600/400?5" />
+      </a>
+
+      <a class="grid-item glightbox h2" href="https://picsum.photos/1200/900?6" data-gallery="gallery">
+        <img src="https://picsum.photos/600/800?6" />
+      </a>
+
+      <a class="grid-item glightbox" href="https://picsum.photos/1200/900?7" data-gallery="gallery">
+        <img src="https://picsum.photos/600/400?7" />
+      </a>
+
+      <a class="grid-item glightbox" href="https://picsum.photos/1200/900?8" data-gallery="gallery">
+        <img src="https://picsum.photos/600/400?8" />
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Masonry -->
+  <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+  <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+
+  <!-- GLightbox -->
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
